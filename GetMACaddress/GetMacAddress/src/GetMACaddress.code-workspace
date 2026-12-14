@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"name": "GetMacAddress",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
