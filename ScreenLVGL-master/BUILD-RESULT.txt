@@ -1,0 +1,9 @@
+Build verified: 2026-11-06
+Command: pio run -e esp32dev
+Result: SUCCESS; firmware.bin generated
+Platform: platformio/espressif32 6.9.0
+Arduino-ESP32: 2.0.17
+RAM: 69132 / 327680 bytes (21.1%)
+Flash: 1073461 / 1310720 bytes (81.9%)
+Existing UI warnings remain (NUM_SWITCHES redefinition and image pointer types).
+No board upload or hardware validation performed.

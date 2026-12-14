@@ -1,0 +1,32 @@
+วิธีใช้งานโปรเจกต์ที่แก้ไข
+
+1. แตก ZIP ลงโฟลเดอร์ใหม่ที่พาธสั้น เช่น C:\esp\ScreenLVGL-master
+   อย่าทับโปรเจกต์ที่เคยคัดลอก esp_*.h ลง src/include
+   พาธที่ยาวบน Windows อาจทำให้ GCC หา header ภายใน LVGL ไม่พบ
+2. เปิดโฟลเดอร์ ScreenLVGL-master ที่มี platformio.ini ด้วย VS Code
+3. ใช้ PlatformIO: Build หรือเปิด PlatformIO Terminal แล้วรัน:
+   pio run -e esp32dev
+4. เมื่อต้องการล้างผลบิลด์เก่า:
+   pio run -e esp32dev -t clean
+   pio run -e esp32dev
+
+การเปลี่ยนแปลง
+- ล็อก platformio/espressif32@6.9.0 ซึ่งใช้ Arduino-ESP32 2.0.17
+  และ ESP-IDF 4.4 ที่อยู่ใน Arduino SDK ให้ตรงกับ API ของโค้ดเดิม
+- กำหนด LV_CONF_INCLUDE_SIMPLE และ -Ilib เพื่อให้ทุกไลบรารีใช้ lib/lv_conf.h
+- เอา lib_extra_dirs = lib ที่ซ้ำกับโฟลเดอร์ไลบรารีมาตรฐานออก
+- คงโค้ดแอปและการตั้งค่าจอเดิม
+
+เกี่ยวกับ esp_attr.h
+ไฟล์นี้ต้องมาจาก SDK ของ framework ที่ PlatformIO เลือก
+อย่าคัดลอก header ของ ESP-IDF ลง src/include หรือชี้ include path ไป SDK คนละรุ่น
+ZIP ต้นฉบับที่ได้รับไม่มี #include "esp_attr.h" ใน lib/lv_conf.h
+จึงต่างจากไฟล์ในภาพและไม่สามารถยืนยันสาเหตุทั้งหมดของโปรเจกต์ในภาพได้
+
+ใช้ Arduino บน PlatformIO ตามที่เลือก ไม่ใช่โปรเจกต์ ESP-IDF ล้วน
+ให้ใช้ปุ่ม Build ของ PlatformIO ไม่ใช่ ESP-IDF: Build
+การติดตั้ง ESP-IDF extension ไม่ได้เปลี่ยน framework ใน platformio.ini
+
+ก่อนใช้งานจริง ให้ตรวจ MACAddress ใน src/ESPNOWConfig.cpp ให้ตรงกับบอร์ดปลายทาง
+การตั้งค่าจอและขาต่อยังคงตาม ZIP เดิม ต้องตรงกับฮาร์ดแวร์ของคุณ
+ไม่มีการแฟลชหรือทดสอบกับบอร์ดจริงในงานนี้
