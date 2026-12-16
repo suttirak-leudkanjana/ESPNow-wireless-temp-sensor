@@ -1,4 +1,4 @@
-# ESP-NOW Wireless Temperature Sensor
+# ESP-NOW Dual Wireless Temperature Sensor
 
 ระบบวัดอุณหภูมิ 2 ช่องผ่าน ESP-NOW โดยแยกเฟิร์มแวร์สำหรับจอ Master และบอร์ดเซนเซอร์ Slave เป็นคนละโปรเจกต์ PlatformIO
 
