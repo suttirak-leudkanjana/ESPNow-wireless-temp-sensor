@@ -1,0 +1,5 @@
+# KiCad local editor state and history
+.history/
+*.kicad_prl
+*.lck
+~*

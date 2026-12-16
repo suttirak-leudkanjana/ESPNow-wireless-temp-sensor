@@ -33,6 +33,7 @@ MAX6675 #1 / #2 → ESP32-C3 Slave ── อุณหภูมิ 2 ช่อ�
 │   ├── BUILD-NOTES.txt
 │   └── BUILD-RESULT.txt
 ├── GetMACaddress/          # ตัวอย่างอ่าน MAC address
+├── PCB/                    # KiCad: schematic, PCB, Gerber และไลบรารี (R1)
 ├── images/                 # ภาพบอร์ดและภาพประกอบ
 ├── LICENSE
 └── README.md
@@ -156,6 +157,17 @@ pio run -d ESP-Slave -e esp32c3 -t clean
 
 - [PlatformIO: pio run — environment, project directory และ upload port](https://docs.platformio.org/en/latest/core/userguide/cmd_run.html)
 - [PlatformIO: Serial Monitor](https://docs.platformio.org/en/latest/core/userguide/device/cmd_monitor.html)
+
+## PCB / KiCad
+
+ไฟล์ออกแบบอยู่ใน [PCB/R1](PCB/R1/) เปิดโปรเจกต์ `Car Temp Sensor ESP32x2.kicad_pro` ด้วย KiCad เพื่อเข้าถึง schematic และ PCB layout
+
+- `gerber/`: ไฟล์ Gerber และ drill ที่อยู่ในชุด local
+- `libraries/`: symbol, footprint และ 3D model ที่มากับโปรเจกต์
+- `fp-lib-table` / `sym-lib-table`: ตารางไลบรารีของโปรเจกต์
+- อ่านวิธีใช้เพิ่มเติมใน [README-TH.txt](PCB/R1/README-TH.txt)
+
+Git จะไม่เก็บ `.history/`, `*.kicad_prl` และไฟล์ล็อก ซึ่งเป็นประวัติ/สถานะเฉพาะเครื่อง
 
 ## License
 

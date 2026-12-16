@@ -1,0 +1,66 @@
+{
+  "project": "Car Temp Sensor ESP32x2",
+  "kicad_version": "10.0.8",
+  "symbol_count": 6,
+  "symbols": [
+    "Device:C",
+    "ESP32-C3_SUPERMINI:ESP32-C3_SUPERMINI",
+    "MAX6675:MAX6675ISA",
+    "ScrewTerminal_2P:Screw_Terminal_2P_5.08mm",
+    "power:GND",
+    "power:VCC"
+  ],
+  "footprint_count": 6,
+  "footprints": [
+    "libraries/footprints/Capacitor_SMD.pretty/C_0805_2012Metric.kicad_mod",
+    "libraries/footprints/ESP32-C3_SUPERMINI.pretty/ESP32-C3_SuperMini_THT.kicad_mod",
+    "libraries/footprints/LED_SMD.pretty/LED_0805_2012Metric.kicad_mod",
+    "libraries/footprints/MAX6675.pretty/SOIC-8_3.9x4.9mm_P1.27mm.kicad_mod",
+    "libraries/footprints/ProjectMechanical.pretty/MountingHole_3.2mm_M3.kicad_mod",
+    "libraries/footprints/ScrewTerminal_2P.pretty/Screw_Terminal_2P_5.08mm.kicad_mod"
+  ],
+  "unique_3d_files": 5,
+  "models": {
+    "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step": {
+      "file": "libraries/3dmodels/9a669c1a2f_C_0805_2012Metric.step",
+      "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
+    },
+    "C:/Users/pond_/Documents/Codex/2026-11-14/j/outputs/ESP32-C3-SuperMini/3dmodels/ESP32-C3_SUPERMINI.step": {
+      "file": "libraries/3dmodels/c568b0509f_ESP32-C3_SUPERMINI.step",
+      "sha256": "c568b0509f6b776fdff8e9dab97ab5899bdc36eb186a2e88ea1ca6ea16e15372"
+    },
+    "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step": {
+      "file": "libraries/3dmodels/0aa8b79180_LED_0805_2012Metric.step",
+      "sha256": "0aa8b791804f5d72a2fc7d1bf231dd9959207d83df8ad801176fbc459f575b98"
+    },
+    "C:/Users/pond_/Documents/Codex/2026-11-14/j/outputs/MAX6675/MAX6675.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step": {
+      "file": "libraries/3dmodels/07f46cff37_SOIC-8_3.9x4.9mm_P1.27mm.step",
+      "sha256": "07f46cff378d30e6c27dfd5a03092c795323f86d91c71fc7e743f4f418dc553a"
+    },
+    "C:/Users/pond_/Documents/Codex/2026-11-14/j/outputs/ScrewTerminal_2P/3dmodels/TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.step": {
+      "file": "libraries/3dmodels/2684469b03_TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.step",
+      "sha256": "2684469b03d2dd46f26862eb86eb283215344c311dd485db877e7139b5381497"
+    }
+  },
+  "validation": "Portable libraries validated previously. Tracks updated to 0.254 mm and copper zones refilled. Final DRC: 0 errors, 0 unconnected, 2 pre-existing footprint-library mismatch warnings.",
+  "native_validation": {
+    "library_symbol_svg_exports": 6,
+    "library_footprint_svg_exports": 6,
+    "relocated_step_export": "passed",
+    "relocated_netlist_export": "passed",
+    "note": "Validated with KiCad 10.0.8 in a separate directory. Not tested on a second physical computer."
+  },
+  "track_width_update": {
+    "date": "2026-11-24",
+    "segments": 134,
+    "min_mm": 0.254,
+    "min_mil": 10,
+    "via_move_mm": [
+      -0.045,
+      0
+    ],
+    "drc_errors": 0,
+    "unconnected": 0,
+    "existing_warnings": 2
+  }
+}
