@@ -374,7 +374,10 @@
 		(solder_mask_margin 0.102)
 		(uuid "dff5f3b7-5888-4dcd-bb56-fe2a6d7542b8")
 	)
-(model "${KIPRJMOD}/libraries/3dmodels/c568b0509f_ESP32-C3_SUPERMINI.step" (offset (xyz 0 0 3)) (scale (xyz 1 1 1)) (rotate (xyz -90 0 0))))
+(model "${KIPRJMOD}/libraries/3dmodels/ESP32-C3_SuperMini_detailed.step" (offset (xyz 0 0 2.6)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+	(model "${KIPRJMOD}/libraries/3dmodels/PinHeader_1x08_P2.54mm_Vertical_Trimmed.step" (offset (xyz -7.62 -7.88 2.54)) (scale (xyz 1 1 1)) (rotate (xyz 180 0 0)))
+	(model "${KIPRJMOD}/libraries/3dmodels/PinHeader_1x08_P2.54mm_Vertical_Trimmed.step" (offset (xyz 7.62 -7.88 2.54)) (scale (xyz 1 1 1)) (rotate (xyz 180 0 0)))
+	(model "${KIPRJMOD}/libraries/3dmodels/ESP32-C3_SuperMini_solder.step" (offset (xyz 0 0 3.555)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0))))
 
 
 
