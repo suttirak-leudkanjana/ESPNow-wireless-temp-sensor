@@ -3957,7 +3957,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C5"
-			(at 0 1.845952 0)
+			(at 2.3 0 0)
 			(layer "F.SilkS")
 			(uuid "d786e3db-5b80-48ef-a9bc-61215e9a6d9a")
 			(effects
@@ -3968,7 +3968,7 @@
 			)
 		)
 		(property "Value" "0.1"
-			(at -1.5324 2.017381 0)
+			(at -2.4 0 0)
 			(layer "F.SilkS")
 			(uuid "eb8824fd-8650-4faf-a518-fc3a63f29b2c")
 			(effects
@@ -4120,7 +4120,7 @@
 			)
 		)
 		(property "Value" "SN65HVD11DR"
-			(at 4.7905 -8.865713 0)
+			(at 4.8 -9.1 0)
 			(layer "F.SilkS")
 			(uuid "e4c62b84-2ee6-4f3d-b050-98c4ecf4b594")
 			(effects
@@ -12781,7 +12781,7 @@
 		(uuid "a0a76b24-71a4-47c1-be56-f1ccf0e8306a")
 	)
 	(via
-		(at 77.6 57)
+		(at 77.9 58.4)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
