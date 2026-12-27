@@ -6516,7 +6516,7 @@
 		(fields_autoplaced yes)
 		(uuid "3773acc5-eb47-477a-939e-a3504f6c1c31")
 		(property "Reference" "U1"
-			(at 33.8933 27.94 0)
+			(at 33.8933 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6526,7 +6526,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "MAX6675ISA"
 			(at 33.8933 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7895,7 +7895,7 @@
 		(fields_autoplaced yes)
 		(uuid "854a4c1d-87ca-4d79-bafb-f82288018806")
 		(property "Reference" "U2"
-			(at 82.1533 27.94 0)
+			(at 82.1533 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7905,7 +7905,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "MAX6675ISA"
 			(at 82.1533 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
