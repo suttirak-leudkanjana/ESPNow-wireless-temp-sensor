@@ -1,5 +1,5 @@
 Drill report for Car Temp Sensor ESP32x2.kicad_pcb
-Created on 2026-12-30T22:59:42
+Created on 2026-12-30T23:18:01
 
 Copper Layer Stackup:
     =============================================================
@@ -10,13 +10,13 @@ Copper Layer Stackup:
 Drill file 'Car Temp Sensor ESP32x2-PTH.drl' contains
     plated through holes:
     =============================================================
-    T1  0.300mm  0.0118"  (96 holes))
+    T1  0.300mm  0.0118"  (100 holes))
     T2  0.400mm  0.0157"  (13 holes))
     T3  0.800mm  0.0315"  (6 holes))
     T4  1.000mm  0.0394"  (28 holes))
     T5  1.400mm  0.0551"  (11 holes))
 
-    Total plated holes count 154
+    Total plated holes count 158
 
 
 Drill file 'Car Temp Sensor ESP32x2-NPTH.drl' contains
